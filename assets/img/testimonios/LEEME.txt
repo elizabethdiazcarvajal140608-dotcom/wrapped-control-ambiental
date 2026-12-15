@@ -1,0 +1,6 @@
+Fotos de los testimonios (una por persona, cuadradas, mínimo 400 x 400 px, JPG).
+Nombres que espera data/config.json:
+  agronomo-pastos.jpg
+  brayan-stiven.jpg
+  brando-rincon.jpg   (testimonio desactivado por ahora)
+Solo con autorización escrita de cada persona. Si falta una foto, la pantalla muestra un marcador.
